@@ -122,10 +122,10 @@
         </article>
         <article class="cmd">
           <h3>pfm list <span class="what">ver todos os itens</span></h3>
-          <p>Tabela com título, tipo, usuário, URL e o que mais cada item guarda: campos extras, 2FA, quantos códigos de recuperação restam, quantos arquivos anexados, e se programas podem ler o item. Nunca mostra senhas.</p>
+          <p>Tabela com título, tipo, usuário, URL e o que mais cada item guarda: campos extras, 2FA, quantos códigos de recuperação restam, quantos arquivos anexados, e se programas podem ler o item. Nunca mostra senhas. No terminal a tabela se ajusta à largura da janela, encurtando URLs e títulos longos com <code>…</code>; <code>pfm show</code> mostra cada valor inteiro.</p>
           <div class="ex">
             <div class="line"><span class="c">pfm list</span><button type="button">Copiar</button></div>
-            <div class="line"><span class="c">pfm list | grep -i kimi  <span class="hash"># filtrar</span></span><button type="button">Copiar</button></div>
+            <div class="line"><span class="c">pfm list kimi  <span class="hash"># só os itens com esse texto em alguma coluna</span></span><button type="button">Copiar</button></div>
           </div>
         </article>
         <article class="cmd">
@@ -481,7 +481,7 @@
             <div class="line"><span class="c">pfm unlock --for 8h  <span class="hash"># 2. liberar, com a frase mestra</span></span><button type="button">Copiar</button></div>
             <div class="line"><span class="c">pfm get "deepseek api key" --stdout  <span class="hash"># 3. o que o programa roda</span></span><button type="button">Copiar</button></div>
             <div class="line"><span class="c">DEEPSEEK_API_KEY="$(pfm get 'deepseek api key' --stdout)" ./meu-script  <span class="hash"># num script</span></span><button type="button">Copiar</button></div>
-            <div class="line"><span class="c">pfm status  <span class="hash"># o que o agente guarda e por quanto tempo</span></span><button type="button">Copiar</button></div>
+            <div class="line"><span class="c">pfm status  <span class="hash"># quantos itens o agente guarda e por quanto tempo</span></span><button type="button">Copiar</button></div>
             <div class="line"><span class="c">pfm lock  <span class="hash"># esvazia o agente agora</span></span><button type="button">Copiar</button></div>
           </div>
           <p class="note">Sem agente liberado, o <code>get --stdout</code> fora de um terminal falha na hora, em vez de ficar esperando uma frase que ninguém vai digitar.</p>
@@ -635,10 +635,10 @@
         </article>
         <article class="cmd">
           <h3>pfm list <span class="what">see every item</span></h3>
-          <p>A table with title, kind, username, URL and what else each item holds: extra fields, 2FA, how many recovery codes are left, how many files are attached, and whether programs may read it. Never shows passwords.</p>
+          <p>A table with title, kind, username, URL and what else each item holds: extra fields, 2FA, how many recovery codes are left, how many files are attached, and whether programs may read it. Never shows passwords. At a terminal the table fits the window's width, shortening long URLs and titles with <code>…</code>; <code>pfm show</code> has every value whole.</p>
           <div class="ex">
             <div class="line"><span class="c">pfm list</span><button type="button">Copy</button></div>
-            <div class="line"><span class="c">pfm list | grep -i kimi  <span class="hash"># filter</span></span><button type="button">Copy</button></div>
+            <div class="line"><span class="c">pfm list kimi  <span class="hash"># only the items with that text in a column</span></span><button type="button">Copy</button></div>
           </div>
         </article>
         <article class="cmd">
@@ -994,7 +994,7 @@
             <div class="line"><span class="c">pfm unlock --for 8h  <span class="hash"># 2. release it, with the master phrase</span></span><button type="button">Copy</button></div>
             <div class="line"><span class="c">pfm get "deepseek api key" --stdout  <span class="hash"># 3. what the program runs</span></span><button type="button">Copy</button></div>
             <div class="line"><span class="c">DEEPSEEK_API_KEY="$(pfm get 'deepseek api key' --stdout)" ./my-script  <span class="hash"># in a script</span></span><button type="button">Copy</button></div>
-            <div class="line"><span class="c">pfm status  <span class="hash"># what the agent holds and for how long</span></span><button type="button">Copy</button></div>
+            <div class="line"><span class="c">pfm status  <span class="hash"># how many items the agent holds and for how long</span></span><button type="button">Copy</button></div>
             <div class="line"><span class="c">pfm lock  <span class="hash"># empties the agent now</span></span><button type="button">Copy</button></div>
           </div>
           <p class="note">With no agent released, <code>get --stdout</code> outside a terminal fails at once, instead of waiting for a phrase nobody will type.</p>
